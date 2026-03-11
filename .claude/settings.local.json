@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/francoismorand/adaptive-learning-app/**)",
+      "Bash(mv PLAN.md /tmp/PLAN.md)",
+      "Bash(mv .claude /tmp/.claude_backup)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --turbopack)",
+      "Read(//private/tmp/**)",
+      "Bash(npx create-next-app@latest adaptive-learning-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --turbopack --no-experimental-app 2)",
+      "Bash(1:*)",
+      "Bash(cp -r /tmp/adaptive-learning-app/* /Users/francoismorand/Elearning3.0_claude/)",
+      "Bash(cp /tmp/adaptive-learning-app/.gitignore /Users/francoismorand/Elearning3.0_claude/)",
+      "Bash(cp /tmp/adaptive-learning-app/.eslintrc.json /Users/francoismorand/Elearning3.0_claude/)",
+      "Bash(cp -r /tmp/adaptive-learning-app/.next /Users/francoismorand/Elearning3.0_claude/)",
+      "Bash(cp /tmp/PLAN.md /Users/francoismorand/Elearning3.0_claude/)",
+      "Bash(rm -rf /tmp/adaptive-learning-app /tmp/PLAN.md /tmp/.claude_backup)",
+      "Bash(rm -rf /Users/francoismorand/adaptive-learning-app)",
+      "Bash(npx shadcn@latest init -d)"
+    ]
+  }
+}
