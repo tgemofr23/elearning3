@@ -1,0 +1,97 @@
+{
+  "common": {
+    "appName": "Adaptive Learning",
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Valider",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat",
+    "confirm": "Confirmer",
+    "error": "Une erreur est survenue",
+    "success": "Opération réussie"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "logout": "Se déconnecter",
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "loginWithGoogle": "Continuer avec Google",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?"
+  },
+  "dashboard": {
+    "greeting": "Bonjour",
+    "recommendation": "Ce qui te fera progresser maintenant",
+    "streak": "Série en cours",
+    "days": "jours",
+    "quickActions": {
+      "sprint": "J'ai 3 min",
+      "practice": "J'ai 10 min"
+    },
+    "pendingReviews": "Révisions en attente",
+    "dailyChallenge": "Défi du jour",
+    "mastery": "Maîtrise globale"
+  },
+  "session": {
+    "sprint": "Sprint",
+    "practice": "Practice",
+    "startSession": "Commencer la session",
+    "endSession": "Terminer",
+    "questionOf": "Question {current} sur {total}",
+    "timeRemaining": "Temps restant",
+    "sessionComplete": "Session terminée !",
+    "xpEarned": "XP gagnés",
+    "nextReview": "Prochaine révision"
+  },
+  "coach": {
+    "title": "Coach IA",
+    "thinking": "Le coach réfléchit...",
+    "placeholder": "Écris ta réponse...",
+    "recordAudio": "Enregistrer un audio",
+    "stopRecording": "Arrêter l'enregistrement",
+    "playAudio": "Écouter",
+    "textMode": "Mode texte",
+    "audioMode": "Mode audio"
+  },
+  "competencies": {
+    "title": "Carte de compétences",
+    "mastery": "Maîtrise",
+    "beginner": "Débutant",
+    "intermediate": "Intermédiaire",
+    "advanced": "Avancé",
+    "expert": "Expert",
+    "consolidating": "En consolidation",
+    "proofOfMastery": "Preuves de maîtrise"
+  },
+  "admin": {
+    "title": "Administration",
+    "competencies": "Compétences",
+    "content": "Contenu",
+    "learners": "Apprenants",
+    "analytics": "Analytique",
+    "createCompetency": "Nouvelle compétence",
+    "createAtom": "Nouvel atome",
+    "draft": "Brouillon",
+    "published": "Publié",
+    "atomTypes": {
+      "notion": "Notion",
+      "example": "Exemple",
+      "counter_example": "Contre-exemple",
+      "question": "Question",
+      "case_study": "Cas pratique",
+      "simulation": "Simulation",
+      "recall": "Rappel",
+      "video_capsule": "Capsule vidéo",
+      "real_challenge": "Défi réel",
+      "conversation": "Conversation"
+    }
+  }
+}

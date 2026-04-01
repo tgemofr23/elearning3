@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#ff7b03"/>
+  <circle cx="256" cy="220" r="90" fill="#ffc940" opacity="0.3"/>
+  <path d="M200 200 C200 160, 312 160, 312 200 C312 240, 280 250, 280 270 L232 270 C232 250, 200 240, 200 200Z" fill="white"/>
+  <circle cx="240" cy="195" r="8" fill="#1a1a2e"/>
+  <circle cx="272" cy="195" r="8" fill="#1a1a2e"/>
+  <path d="M240 220 Q256 235 272 220" stroke="#1a1a2e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="256" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="48" fill="white">LEARN</text>
+</svg>
